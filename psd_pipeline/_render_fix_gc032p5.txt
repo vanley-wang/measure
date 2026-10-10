@@ -1,0 +1,143 @@
+=== MedNext_FXN_2023 (冻结ICC标签) ===
+  掩码 32 个
+  [跳过-已存在] B10 Day3
+  [跳过-已存在] B11 Day3
+  [跳过-已存在] B2 Day3
+  [跳过-已存在] B3 Day3
+  [跳过-已存在] B4 Day3
+  [跳过-已存在] B5 Day3
+  [跳过-已存在] B6 Day3
+  [跳过-已存在] B7 Day3
+  [跳过-已存在] B8 Day3
+  [跳过-已存在] B9 Day3
+  [跳过-已存在] C10 Day3
+  [跳过-已存在] C11 Day3
+  [跳过-已存在] C2 Day3
+  [跳过-已存在] C3 Day3
+  [跳过-已存在] C4 Day3
+  [跳过-已存在] C5 Day3
+  [跳过-已存在] C6 Day3
+  [跳过-已存在] C7 Day3
+  [跳过-已存在] C8 Day3
+  [跳过-已存在] C9 Day3
+  [跳过-已存在] D11 Day3
+  [跳过-已存在] E11 Day3
+  [跳过-已存在] F10 Day3
+  [跳过-已存在] F11 Day3
+  [跳过-已存在] F2 Day3
+  [跳过-已存在] F3 Day3
+  [跳过-已存在] F4 Day3
+  [跳过-已存在] F5 Day3
+  [跳过-已存在] F6 Day3
+  [跳过-已存在] F7 Day3
+  [跳过-已存在] F8 Day3
+  [跳过-已存在] F9 Day3
+  掩码 32 个
+  [跳过-已存在] B10 Day5
+  [跳过-已存在] B11 Day5
+  [跳过-已存在] B2 Day5
+  [跳过-已存在] B3 Day5
+  [跳过-已存在] B4 Day5
+  [跳过-已存在] B5 Day5
+  [跳过-已存在] B6 Day5
+  [跳过-已存在] B7 Day5
+  [跳过-已存在] B8 Day5
+  [跳过-已存在] B9 Day5
+  [跳过-已存在] C10 Day5
+  [跳过-已存在] C11 Day5
+  [跳过-已存在] C2 Day5
+  [跳过-已存在] C3 Day5
+  [跳过-已存在] C4 Day5
+  [跳过-已存在] C5 Day5
+  [跳过-已存在] C6 Day5
+  [跳过-已存在] C7 Day5
+  [跳过-已存在] C8 Day5
+  [跳过-已存在] C9 Day5
+  [跳过-已存在] D11 Day5
+  [跳过-已存在] E11 Day5
+  [跳过-已存在] F10 Day5
+  [跳过-已存在] F11 Day5
+  [跳过-已存在] F2 Day5
+  [跳过-已存在] F3 Day5
+  [跳过-已存在] F4 Day5
+  [跳过-已存在] F5 Day5
+  [跳过-已存在] F6 Day5
+  [跳过-已存在] F7 Day5
+  [跳过-已存在] F8 Day5
+  [跳过-已存在] F9 Day5
+=== GC032_P5 (冻结ICC K6标签) ===
+  掩码 36 个
+  [OK] C1 Day3: 771 organoids  C0:0.8%, C2:99.2%
+  [OK] C10 Day3: 944 organoids  C0:0.5%, C2:99.4%, C3:0.1%
+  [OK] C11 Day3: 961 organoids  C0:1.4%, C1:0.2%, C2:98.3%, C3:0.1%
+  [OK] C12 Day3: 705 organoids  C0:1.3%, C1:0.4%, C2:98.3%
+  [OK] C2 Day3: 1012 organoids  C0:1.4%, C1:0.2%, C2:98.0%, C3:0.4%
+  [OK] C3 Day3: 997 organoids  C0:1.1%, C1:0.4%, C2:98.5%
+  [OK] C4 Day3: 1089 organoids  C0:1.6%, C2:98.3%, C3:0.2%
+  [OK] C5 Day3: 912 organoids  C0:1.8%, C1:0.4%, C2:97.8%
+  [OK] C6 Day3: 949 organoids  C0:1.7%, C2:98.2%, C3:0.1%
+  [OK] C7 Day3: 1050 organoids  C0:1.0%, C1:0.1%, C2:98.8%, C3:0.1%
+  [OK] C8 Day3: 1057 organoids  C0:1.4%, C2:98.5%, C3:0.1%
+  [OK] C9 Day3: 781 organoids  C0:0.6%, C1:0.6%, C2:98.6%, C3:0.1%
+  [OK] D1 Day3: 545 organoids  C0:1.3%, C1:0.2%, C2:98.5%
+  [OK] D2 Day3: 892 organoids  C0:1.7%, C1:0.2%, C2:98.1%
+  [OK] D3 Day3: 945 organoids  C0:1.6%, C1:0.2%, C2:97.9%, C3:0.3%
+  [OK] D4 Day3: 1080 organoids  C0:2.2%, C1:0.1%, C2:97.5%, C3:0.2%
+  [OK] D5 Day3: 1051 organoids  C0:2.0%, C2:97.5%, C3:0.5%
+  [OK] D6 Day3: 924 organoids  C0:1.4%, C1:0.3%, C2:97.8%, C3:0.4%
+  [OK] E1 Day3: 660 organoids  C0:1.7%, C1:0.2%, C2:98.2%
+  [OK] E2 Day3: 888 organoids  C0:0.8%, C2:99.2%
+  [OK] E3 Day3: 972 organoids  C0:1.4%, C1:0.2%, C2:98.4%
+  [OK] E4 Day3: 996 organoids  C0:2.1%, C1:0.1%, C2:97.8%
+  [OK] E5 Day3: 1113 organoids  C0:1.6%, C1:0.1%, C2:98.2%, C3:0.1%
+  [OK] E6 Day3: 754 organoids  C0:1.1%, C1:0.3%, C2:98.7%
+  [OK] F1 Day3: 592 organoids  C0:1.2%, C2:98.8%
+  [OK] F10 Day3: 910 organoids  C0:1.1%, C1:0.1%, C2:98.8%
+  [OK] F11 Day3: 903 organoids  C0:1.4%, C1:0.3%, C2:98.1%, C3:0.1%
+  [OK] F12 Day3: 702 organoids  C0:1.6%, C1:0.4%, C2:97.9%, C3:0.1%
+  [OK] F2 Day3: 865 organoids  C0:2.3%, C1:0.3%, C2:97.3%
+  [OK] F3 Day3: 973 organoids  C0:1.6%, C1:0.4%, C2:97.8%, C3:0.1%
+  [OK] F4 Day3: 975 organoids  C0:1.3%, C1:0.4%, C2:98.3%
+  [OK] F5 Day3: 1087 organoids  C0:0.9%, C1:0.1%, C2:98.7%, C3:0.3%
+  [OK] F6 Day3: 983 organoids  C0:1.0%, C1:0.1%, C2:98.7%, C3:0.2%
+  [OK] F7 Day3: 1006 organoids  C0:1.4%, C1:0.3%, C2:98.3%
+  [OK] F8 Day3: 865 organoids  C0:2.0%, C2:98.0%
+  [OK] F9 Day3: 658 organoids  C0:1.8%, C1:0.5%, C2:97.7%
+  掩码 36 个
+  [OK] C1 Day5: 589 organoids  C0:1.0%, C1:0.2%, C2:98.8%
+  [OK] C10 Day5: 808 organoids  C0:0.6%, C1:0.2%, C2:98.9%, C3:0.2%
+  [OK] C11 Day5: 761 organoids  C0:0.5%, C1:0.7%, C2:98.2%, C3:0.7%
+  [OK] C12 Day5: 556 organoids  C0:0.9%, C1:0.5%, C2:98.6%
+  [OK] C2 Day5: 699 organoids  C0:2.1%, C1:0.6%, C2:96.6%, C3:0.7%
+  [OK] C3 Day5: 735 organoids  C0:2.3%, C1:0.4%, C2:97.3%
+  [OK] C4 Day5: 782 organoids  C0:1.8%, C1:0.1%, C2:97.6%, C3:0.5%
+  [OK] C5 Day5: 681 organoids  C0:2.3%, C1:0.3%, C2:97.2%, C3:0.1%
+  [OK] C6 Day5: 684 organoids  C0:2.5%, C1:0.1%, C2:96.9%, C3:0.4%
+  [OK] C7 Day5: 915 organoids  C0:1.5%, C1:0.1%, C2:97.8%, C3:0.5%
+  [OK] C8 Day5: 843 organoids  C0:1.3%, C1:0.4%, C2:98.0%, C3:0.4%
+  [OK] C9 Day5: 611 organoids  C0:1.1%, C2:98.7%, C3:0.2%
+  [OK] D1 Day5: 453 organoids  C0:0.7%, C2:99.3%
+  [OK] D2 Day5: 724 organoids  C0:0.3%, C1:0.7%, C2:98.9%, C3:0.1%
+  [OK] D3 Day5: 843 organoids  C0:1.2%, C2:98.5%, C3:0.4%
+  [OK] D4 Day5: 923 organoids  C0:1.3%, C1:0.5%, C2:97.8%, C3:0.3%
+  [OK] D5 Day5: 975 organoids  C0:0.7%, C1:0.4%, C2:98.4%, C3:0.5%
+  [OK] D6 Day5: 816 organoids  C0:0.6%, C1:0.5%, C2:98.4%, C3:0.5%
+  [OK] E1 Day5: 522 organoids  C0:1.0%, C1:0.4%, C2:98.7%
+  [OK] E2 Day5: 698 organoids  C0:0.7%, C1:0.4%, C2:98.9%
+  [OK] E3 Day5: 782 organoids  C0:0.9%, C1:0.4%, C2:98.7%
+  [OK] E4 Day5: 862 organoids  C0:0.9%, C1:0.2%, C2:98.7%, C3:0.1%
+  [OK] E5 Day5: 986 organoids  C0:0.4%, C1:0.7%, C2:98.4%, C3:0.5%
+  [OK] E6 Day5: 727 organoids  C0:1.1%, C1:0.1%, C2:98.6%, C3:0.1%
+  [OK] F1 Day5: 374 organoids  C0:0.5%, C1:0.3%, C2:99.2%
+  [OK] F10 Day5: 509 organoids  C0:2.2%, C1:0.6%, C2:97.2%
+  [OK] F11 Day5: 625 organoids  C0:1.9%, C1:0.8%, C2:97.3%
+  [OK] F12 Day5: 571 organoids  C0:2.1%, C1:0.4%, C2:97.5%
+  [OK] F2 Day5: 589 organoids  C0:3.2%, C1:0.5%, C2:96.3%
+  [OK] F3 Day5: 650 organoids  C0:2.9%, C2:96.8%, C3:0.3%
+  [OK] F4 Day5: 727 organoids  C0:1.9%, C1:0.1%, C2:97.8%, C3:0.1%
+  [OK] F5 Day5: 773 organoids  C0:2.2%, C1:0.1%, C2:97.4%, C3:0.3%
+  [OK] F6 Day5: 728 organoids  C0:1.4%, C2:98.5%, C3:0.1%
+  [OK] F7 Day5: 750 organoids  C0:2.9%, C1:0.5%, C2:96.5%
+  [OK] F8 Day5: 666 organoids  C0:2.3%, C1:0.2%, C2:97.6%
+  [OK] F9 Day5: 491 organoids  C0:3.5%, C1:0.4%, C2:95.9%, C3:0.2%
+[Done]
