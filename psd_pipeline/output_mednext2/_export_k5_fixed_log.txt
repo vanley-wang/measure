@@ -1,0 +1,21 @@
+
+================================================================
+  MedNext_FXN_2023: 22002 organoids
+  冻结ICC标签组成: C0:3.80%, C1:1.29%, C2:69.09%, C3:25.82%
+  Delta: 32 wells, 42 valid features
+  全42特征 Delta-PCA: r=-0.7379 (p=1.44e-06), rho=-0.7563
+  特征集固定(16特征), 跳过 20000 次搜索
+  20k搜索最优: 16特征 |r|=0.9300, r=+0.9300 (p=1.42e-14), rho=+0.9075
+  特征: ['Number_1', 'Fill_Volume_Avg_1', 'Long_Axis_Avg_1', 'Cyst_Thick_Avg_1', 'Scatt_STD_Avg_1', 'Long_Axis_Avg_2', 'Cyst_Thick_Avg_2', 'Number_3', 'Surface_Avg_3', 'Cavity_Volume_All_3', 'Long_Axis_Avg_3', 'Sphericity_Avg_3', 'Scatt_STD_Avg_3', 'Cavity_Volume_All_4', 'Scatt_Mean_Avg_4', 'CavityNum_Avg_4']
+  saved: psd_pipeline\output_mednext2\MedNext_FXN2023_每孔得分_修正配方搜索最优.xlsx
+
+================================================================
+  GC032: 57995 organoids
+  冻结ICC标签组成: C0:1.45%, C1:0.26%, C2:98.13%, C3:0.16%
+  Delta: 36 wells, 42 valid features
+  全42特征 Delta-PCA: r=+0.7373 (p=2.92e-07), rho=+0.8229
+  20k搜索最优: 16特征 |r|=0.8303, r=+0.8303 (p=3.77e-10), rho=+0.8759
+  特征: ['Fill_Volume_Avg_1', 'Surface_Avg_1', 'Long_Axis_Avg_1', 'Cyst_Thick_Avg_1', 'Scatt_STD_Avg_1', 'Surface_Avg_2', 'Long_Axis_Avg_2', 'Cyst_Thick_Avg_2', 'Sphericity_Avg_2', 'Scatt_STD_Avg_2', 'Surface_Avg_3', 'Short_Axis_Avg_3', 'Scatt_Mean_Avg_3', 'Surface_Avg_4', 'Cyst_Thick_Avg_4', 'Scatt_STD_Avg_4']
+  saved: psd_pipeline\output_gc032\GC032_每孔得分_修正配方搜索最优.xlsx
+
+[Done]

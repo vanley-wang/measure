@@ -3,10 +3,10 @@
 # 修正配方正式导出 (2026-10-10 与用户确认的论文主线):
 #   冻结 model/Kmeans-scatt.pickle 打标签 (raw 11特征+scaler.transform, 无log)
 #   → 不剔除任何类器官 → 逐孔逐簇48特征 → Delta(D5-D3) 无log1p
-#   → Delta-PCA(4PC, EVR加权) → 20k随机搜索(seed=42)
+#   → Delta-PCA(5PC, EVR加权; 2026-10-11 定版 k=5, 区别于原论文 k=4) → 20k随机搜索(seed=42)
 # 数据集:
-#   A) MedNext_FXN_2023 (32孔, ATP新表)   目标: 全48 r=0.8039 / 搜索 |r|=0.9317 (16特征)
-#   B) GC032 (36孔, ATP.xlsx)             目标: 全48 r=0.6698 / 搜索 |r|=0.8846 (22特征)
+#   A) MedNext_FXN_2023 (32孔, ATP新表)
+#   B) GC032 (36孔, ATP.xlsx)
 # 输出: 每孔得分 + 16/22特征Delta值 + PCA载荷 + EVR权重 + 特征综合权重
 # ============================================================
 import os, pickle, warnings
@@ -19,9 +19,16 @@ from scipy.stats import pearsonr, spearmanr
 warnings.filterwarnings('ignore')
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-N_PC = 4
+N_PC = 5
 RANDOM_SEED = 42
 N_SEARCH = int(os.environ.get('MEDNEXT2_SEARCH_ITER', '20000'))
+
+# 2026-10-11 定版: FXN 特征集固定为 k=5 搜索排行第 3 名(= 原 16 特征组合, |r|=0.9300),
+# 不再自动选最优(排行文件: output_mednext2/搜索组合排行_k5_FXN_20k.xlsx); GC032 仍自动搜索。
+FXN_FIXED_FEATS = ['Number_1', 'Fill_Volume_Avg_1', 'Long_Axis_Avg_1', 'Cyst_Thick_Avg_1',
+                   'Scatt_STD_Avg_1', 'Long_Axis_Avg_2', 'Cyst_Thick_Avg_2', 'Number_3',
+                   'Surface_Avg_3', 'Cavity_Volume_All_3', 'Long_Axis_Avg_3', 'Sphericity_Avg_3',
+                   'Scatt_STD_Avg_3', 'Cavity_Volume_All_4', 'Scatt_Mean_Avg_4', 'CavityNum_Avg_4']
 
 RAW11 = ['Organoids_Volume', 'Organoids_Volume_Fill', 'Organoids_Surface',
          'Cavity_Volume', 'CavityNum', 'LongAxis', 'ShortAxis',
@@ -97,7 +104,7 @@ def fit_eval(X, y, sel=None, n_pc=N_PC):
     return F, pc, w, Xs
 
 
-def run_dataset(tag, df_org, atp_map, out_xlsx):
+def run_dataset(tag, df_org, atp_map, out_xlsx, fixed_feats=None):
     kmeans, scaler, raw_to_final = load_frozen_model()
     df = df_org.copy()
     df['Cluster'] = label_organoids(df, kmeans, scaler, raw_to_final)
@@ -118,22 +125,27 @@ def run_dataset(tag, df_org, atp_map, out_xlsx):
     rho48, _ = spearmanr(F, y)
     print(f'  全{len(feats)}特征 Delta-PCA: r={r48:+.4f} (p={p48:.2e}), rho={rho48:+.4f}')
 
-    # 20k 搜索 (seed=42, 与修正配方完全一致)
+    # 20k 搜索 (seed=42, 与修正配方完全一致); fixed_feats 给定时跳过搜索
     nf = len(feats)
-    rng = np.random.RandomState(RANDOM_SEED)
-    best_r, best_sel = -1.0, None
-    for _ in range(N_SEARCH):
-        n_sel = rng.randint(max(4, nf // 3), nf + 1)
-        sel = tuple(sorted(rng.choice(nf, n_sel, replace=False)))
-        Xs2 = StandardScaler().fit_transform(X[:, sel])
-        pc2 = PCA(n_components=min(N_PC, n_sel), random_state=RANDOM_SEED).fit(Xs2)
-        w2 = pc2.explained_variance_ratio_.copy(); w2 /= w2.sum()
-        r = abs(np.corrcoef(pc2.transform(Xs2) @ w2, y)[0, 1])
-        if r > best_r:
-            best_r, best_sel = r, sel
+    if fixed_feats is not None:
+        best_r, best_sel = -1.0, tuple(sorted(feats.index(f) for f in fixed_feats))
+        print(f'  特征集固定({len(best_sel)}特征), 跳过 {N_SEARCH} 次搜索')
+    else:
+        rng = np.random.RandomState(RANDOM_SEED)
+        best_r, best_sel = -1.0, None
+        for _ in range(N_SEARCH):
+            n_sel = rng.randint(max(4, nf // 3), nf + 1)
+            sel = tuple(sorted(rng.choice(nf, n_sel, replace=False)))
+            Xs2 = StandardScaler().fit_transform(X[:, sel])
+            pc2 = PCA(n_components=min(N_PC, n_sel), random_state=RANDOM_SEED).fit(Xs2)
+            w2 = pc2.explained_variance_ratio_.copy(); w2 /= w2.sum()
+            r = abs(np.corrcoef(pc2.transform(Xs2) @ w2, y)[0, 1])
+            if r > best_r:
+                best_r, best_sel = r, sel
     Fb, pcb, wb, Xb = fit_eval(X, y, sel=best_sel)
     rb, pb = pearsonr(Fb, y)
     rhob, _ = spearmanr(Fb, y)
+    best_r = abs(rb)
     fb = [feats[j] for j in best_sel]
     print(f'  20k搜索最优: {len(fb)}特征 |r|={best_r:.4f}, r={rb:+.4f} (p={pb:.2e}), rho={rhob:+.4f}')
     print(f'  特征: {fb}')
@@ -181,7 +193,8 @@ md = pd.concat([pd.read_csv(os.path.join(HERE, 'output_mednext2', 'organoids_070
                ignore_index=True)
 md['Day'] = np.where(md['Batch'].str.endswith('0701'), 'D3', 'D5')
 run_dataset('MedNext_FXN_2023', md, ATP_FXN,
-            os.path.join(HERE, 'output_mednext2', 'MedNext_FXN2023_每孔得分_修正配方搜索最优.xlsx'))
+            os.path.join(HERE, 'output_mednext2', 'MedNext_FXN2023_每孔得分_修正配方搜索最优.xlsx'),
+            fixed_feats=FXN_FIXED_FEATS)
 
 # ================================================================
 # B) GC032 (与 MedNext 完全相同的自有特征口径: 11基名×4簇, 仅标签用论文模型)
