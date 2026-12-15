@@ -1,0 +1,4624 @@
+ 1  .....................................................................................................................................3
+      1.1 ................................................................................................................3
+            1.1.1  .............................................................3
+            1.1.2  .............................................4
+            1.1.3  .............................................5
+            1.1.4 OCT  .........................................................6
+            1.1.5  .....................................................7
+      1.2 ................................................................................................................8
+            1.2.1  .........................................................8
+            1.2.2 OCT  .....................................................9
+            1.2.3  ...............................................................10
+            1.2.4 OCT  ...................................................................11
+            1.2.5  OAC .........................................12
+            1.2.6  ...........................................................13
+      1.3 ..........................................................................14
+            1.3.1 OCT  ...........................................................14
+            1.3.2  .......................................................15
+            1.3.3  ...............................................................15
+            1.3.4  ...............................................15
+      1.4 ..........................................................................................16
+            1.4.1  SS-OCT  CBS-Net ...................................................16
+            1.4.2  PSD ......................................................17
+            1.4.3  ...................................................17
+            1.4.4 ...............................................................................18
+      1.5 ..................................................................................................................18
+            1.5.1 ...........................................................................................18
+            1.5.2 ...................................................................................19
+
+ 2  OCT  CBS-Net  .........................................20
+      2.1 ..........................................................................20
+            2.1.1  ...............................................................20
+            2.1.2 .......................................................................21
+            2.1.3 OCT ...............................................................................22
+      2.2 OCT  SS-OCT  ..............................................................................................22
+            2.2.1 ...................................................................................22
+            2.2.2 OCT  SS-OCT  ...................................................................23
+            2.2.3 OCT  ...........................................................24
+      2.3 ..............................................................................25
+            2.3.1 OAC  ......................................................................25
+            2.3.2 .......................................................................................................25
+            2.3.3  ...................................................................26
+            2.3.4 OAC  ......................................................................27
+      2.4 ..................................................................................................28
+            2.4.1 ...................................................................................28
+            2.4.2 ...............................................................................................28
+            2.4.3 --.......................................................................29
+            2.4.4 ...........................................................................29
+            2.4.5 .......................................................................................30
+      2.5 MedNeXt-B ......................................................................................31
+            2.5.1 MedNeXt .......................................................................................31
+            2.5.2 .......................................................................31
+            2.5.3 MedNeXt-B --.......................................................................32
+      2.6 CBS-Net  ...................................................................................33
+            2.6.1 .......................................................................................................33
+            2.6.2 ...........................................................................33
+            2.6.3 ...................................................................................34
+      2.7 ICE .......................................................................................34
+            2.7.1 .......................................................................................................34
+            2.7.2 ...................................................................................34
+            2.7.3 ...............................................................................................35
+            2.7.4 ...................................................................................36
+      2.8 GBAG ..................................................................................36
+            2.8.1 .......................................................................................................36
+            2.8.2  Sobel ............................................................................................37
+            2.8.3 ...........................................................................................37
+            2.8.4 .......................................................................................................38
+      2.9 ..................................................................................................38
+            2.9.1  ...............................................................38
+            2.9.2 ...........................................................................................39
+            2.9.3 ...............................................................................................39
+            2.9.4 .......................................................................................................40
+      2.10 CBS-Net  .............................................................................................40
+            2.10.1 .........................................................................................................40
+            2.10.2 .....................................................................................................41
+            2.10.3 .................................................................................41
+            2.10.4 .............................................................................................42
+      2.11 PCA  .......................................................................43
+            2.11.1 K-means++ ...............................................................................43
+            2.11.2 .................................................................................................44
+            2.11.3  Delta  ..............................................................................44
+            2.11.4  .....................................................45
+      2.12 ........................................................................................................................46
+ 3  CBS-Net  ...............................................................................47
+      3.1 ..................................................................................47
+            3.1.1 ...........................................................................................47
+            3.1.2 ...............................................................................................47
+            3.1.3 ...................................................................................48
+      3.2 ......................................................................................................49
+            3.2.1 ...........................................................................................49
+
+                               1  
+
+1.1 
+
+1.1.1 
+      
+
+
+
+
+
+
+
+
+
+
+
+      Two-Dimensional2D
+
+
+
+
+
+
+
+      Patient-Derived OrganoidsPDOs
+PDOs 
+
+
+
+
+
+      
+
+
+[1-3]Intrahepatic CholangiocarcinomaiCCA
+
+
+      PDOs 
+
+
+
+
+
+
+      
+
+
+
+
+
+1.1.2 
+      
+
+
+
+
+
+      
+ATP 
+Adenosine TriphosphateATP
+ ATP 
+
+[1-3]
+
+      ATP 
+
+
+ATP 
+
+
+      
+
+
+
+
+
+      
+
+
+
+
+
+      
+      1 
+
+
+      2 
+
+
+
+      3 
+
+
+
+      4 
+
+
+
+      5 
+
+
+
+      
+
+
+
+
+1.1.3 
+      
+
+
+
+
+      
+
+
+
+
+
+      Quantitative Phase ImagingQPI
+
+QPI 
+
+
+      
+
+
+
+QPI
+
+
+      Optical Coherence Tomography
+OCT
+OCT 
+
+OCT 
+
+
+      
+      
+
+
+
+      
+
+
+
+      
+
+
+
+       OCT 
+
+
+
+1.1.4 OCT 
+      Optical Coherence TomographyOCT
+
+
+
+OCT 
+
+[1-3]OCT 
+
+      OCT  OCT OCT  OCT
+                  Swept-Source Optical Coherence
+TomographySS-OCT
+SS-OCT 
+ A 
+      OCT 
+
+
+OCT
+
+
+
+      Optical Attenuation CoefficientOAC
+OAC 
+ OCT 
+
+ OAC 
+[1-3,28,29]
+
+      OAC 
+
+ OAC 
+
+
+       OCT 
+Zhang [2] OCT 
+
+Yang [1] OAC 
+
+OCT 
+
+      OCT 
+
+ OAC 
+
+ OCT 
+
+       1310 nm SS-OCT 
+
+
+
+1.1.5 
+       OCT 
+
+
+
+
+
+
+
+      
+
+
+ OCT 
+
+
+      
+
+
+
+
+
+      
+
+
+
+
+
+      
+
+Phenotype-
+Stratified DeltaPSD ATP 
+
+
+       SS-OCT 
+
+ OCT 
+
+ OAC
+ OCT 
+
+
+1.2 
+
+1.2.1 
+      
+
+
+
+
+
+
+      
+ ATP MTTCCK-8 
+
+
+
+      
+
+Abdul [4] D-CryptO 
+
+
+
+
+
+      
+
+
+
+
+      OCT 
+OCT 
+Zhang [2] OCT 
+
+ OCT 
+
+
+      
+
+
+ OCT 
+1.2.2 OCT 
+
+      OCT 
+
+
+
+      Gil  OCT 
+
+[ Gil ]
+Bao [7]
+
+
+ OCT 
+
+      OCT 
+Wang [6]
+OrgSegNet  U-Net 
+--
+
+
+      Branciforti [5] OCT 
+
+
+
+
+
+      Cellos [8]
+
+Qin [9] TransOrga-plus 
+
+
+
+      2023 Zhang [2] PCA 
+
+2026 Yang [1] OAC 
+ OCT 
+
+       OCT 
+Li [17] OCT 
+ OCT 
+
+
+      OCT 
+
+
+
+
+
+1.2.3 
+      
+
+
+
+
+
+      
+
+
+
+
+
+      
+
+
+
+
+      Convolutional Neural NetworkCNN
+U-Net --
+[30]nnU-
+Net 
+[26]STU-Net 
+[31]
+
+      
+
+
+
+
+
+      MedNeXt 
+[18] ConvNeXt 
+[19]
+
+           Transformer               UNETR  
+Transformer 
+[12]nnFormer  Transformer  [13]
+SwinUNETR [14]
+
+       Transformer 
+SAM [10,11]
+ OCT 
+
+
+      CNN 
+Transformer 
+
+
+ OCT 
+
+
+1.2.4 OCT 
+      OCT 
+
+
+
+ OCT 
+
+
+      
+
+
+      
+ B Branciforti [5] Wang 
+[6] OCT 
+OrgSegNet 
+
+
+
+
+      Bao 
+[7]
+
+
+
+      
+
+
+
+
+      2026  Li [17]
+ OCT 
+ OCT 
+
+
+      OCT 
+
+
+
+
+
+
+      
+[6]
+[7][4,9]
+
+ SS-OCT 
+
+
+1.2.5  OAC 
+      
+
+
+ OCT 
+
+
+      Zhang [2]
+ OCT 
+Principal Component AnalysisPCA
+
+
+       OAC 
+OAC 
+Yang [1] OAC 
+ OCT 
+ ATP 
+
+
+      Mao [3] OCT 
+
+
+
+      
+
+
+
+
+      
+
+
+
+
+      K-means++
+
+
+
+
+      
+
+
+
+      OAC 
+
+
+
+1.2.6 
+      
+
+
+
+
+
+
+      Longitudinal Radiomics
+Delta Radiomics
+
+Nasief [15] Delta Radiomics 
+Nardone [16] Delta Radiomics
+
+      
+
+
+
+
+
+
+       OCT Yang [1]
+
+ OCT 
+
+      
+ PCA 
+
+
+
+
+      
+
+ PCA 
+
+
+
+      
+ ATP 
+
+
+
+       PCA 
+
+
+
+
+1.3 
+
+      OCT 
+
+ OCT 
+
+
+1.3.1 OCT 
+      OCT 
+
+OCT 
+
+
+
+      
+
+
+
+      
+ OCT 
+ OCT 
+
+1.3.2 
+
+      
+
+
+
+      
+
+
+
+      
+
+
+Kirchhoff [25] Skeleton Recall Loss 
+
+
+
+      
+
+
+1.3.3 
+
+      
+
+
+
+      
+
+
+
+      
+
+ PCA 
+
+
+      
+
+1.3.4 
+
+      
+
+
+      
+
+PCA 
+
+
+
+      
+ OAC 
+
+
+       ATP 
+
+
+
+
+      
+       SS-OCT 
+
+      
+
+ ATP 
+      
+
+1.4 
+
+      
+
+ OCT 
+
+
+1.4.1  SS-OCT  CBS-Net 
+       SS-OCT 
+
+ MedNeXt-B  CBS-NetCoherent-
+enhancement Boundary-aware Skeleton-constrained Network
+
+      
+
+
+      Intra-slice Coherent EnhancementICE
+
+
+
+      GBAG
+ Sobel 
+
+
+      
+
+
+      CBS-Net  OCT 
+
+
+
+
+1.4.2  PSD 
+      
+
+ OCT 
+Phenotype-Stratified DeltaPSD
+
+
+       CBS-Net  OCT 
+ OAC 
+
+       K-means++
+
+
+
+
+      
+ PCA 
+
+
+      
+ ATP 
+
+
+      
+OCT [1] CBS-Net 
+
+
+1.4.3 
+      
+
+ SS-OCT 
+
+
+       1310 nm SS-OCT 
+
+
+       CBS-Net 
+
+
+       OAC 
+ K-means++
+
+       PCA  PSD
+
+
+      
+ ATP  PSD 
+
+      
+
+
+
+1.4.4 
+      
+      1 SS-OCT  CBS-Net  
+
+ OCT  MedNeXt-B 
+
+
+ OCT 
+
+
+      2 PSD  
+
+ PCA 
+
+
+
+      
+ OCT PCA  Delta Radiomics 
+
+
+
+1.5 
+
+1.5.1 
+       OCT 
+
+
+       
+
+ OCT 
+
+
+
+      OCT  CBS-Net  
+OCT  SS-OCT OAC 
+ MedNeXt-B  CBS-Net 
+ICE GBAG 
+
+      CBS-Net  
+ OCT 
+
+ CBS-Net 
+
+
+       PSD   CBS-Net 
+ OAC  K-means++
+ PCA  PSD 
+
+ ATP 
+
+       
+ CBS-Net 
+ PSD 
+
+
+        CBS-Net 
+ PSD 
+
+
+1.5.2 
+       SS-OCT 
+
+
+
+
+       OCT 
+ CBS-Net 
+
+ OAC  K-means++
+ PSD
+ PCA  ATP 
+
+
+      
+ CBS-Net 
+
+
+
+
+      
+OCT 
+
+ 2  OCT  CBS-Net 
+
+                                    
+
+2.1 
+
+2.1.1 
+      intrahepatic cholangiocarcinomaiCCA
+
+Optical Coherence Tomography
+OCT
+
+
+      
+
+
+
+
+
+      
+iCCA 
+ Matrigel 
+ 96 
+
+      
+ II 
+
+Matrigel 
+
+
+       iCCA  Matrigel 
+- 37 
+Matrigel 
+ 37 5% CO
+
+       Advanced DMEM/F12 
+ B27N2HEPESGlutaMAX / EGF
+R-spondin1Noggin N-
+
+
+       OCT 
+
+
+
+
+      
+
+
+
+
+       CH2-01
+II  Matrigel 
+ 1
+2×10/L 
+
+       CH2-02
+
+
+
+2.1.2 
+      
+
+
+       CBS-Net  iCCA  OCT 
+
+ 104  OCT 
+ 52  13 
+ 39 
+
+
+
+      
+ 32  14  2040  80
+M  6  36 5-
+ 5- 5-
+
+
+       Day 3 
+ OCT  48 h  Day 5
+ OCT  ATP 
+ OCT 
+
+       CBS-Net  104 
+PSD  68 
+
+
+
+
+       CH2-03 104  68 
+"
+"
+
+       CH2-04 32  36 
+
+
+
+2.1.3 OCT 
+
+      
+
+
+      
+ CBS-Net 
+
+
+      
+
+ OCT Optical
+Attenuation CoefficientOAC
+
+
+       K-means++
+
+
+
+       Day 3  Day 5 
+Phenotype-Stratified DeltaPSD
+Principal Component AnalysisPCA ATP 
+
+
+      
+CBS-Net  PSD 
+
+
+
+2.2 OCT  SS-OCT 
+
+2.2.1 
+
+Optical Coherence TomographyOCT
+
+
+
+
+
+ OCT 
+
+
+
+
+
+
+
+
+
+       
+
+
+            I =| Er + Es |2           (2.1)
+
+
+
+  I =| Er |2 + | Es |2 +2 Re(Er Es*)  (2.2)
+         
+Re() 2-2
+
+ OCT 
+
+
+
+
+
+
+
+
+
+
+
+ OCT 
+
+ A-scan A-scan
+
+ B-scan
+
+
+
+OCT 
+
+
+
+ CH2-05 OCT 
+
+ SS-OCT 
+
+2.2.2 OCT  SS-OCT 
+
+OCT  OCT  OCT 
+
+ OCT  OCTSpectral-
+
+Domain OCTSD-OCT OCTSwept-Source OCTSS-OCT
+
+ OCT 
+
+
+
+
+
+ OCT 
+
+
+
+OCT OCT 
+
+SS-OCT 
+
+
+
+
+
+
+
+ k z 
+
+ 2kz
+
+  Iint (k)  cos(2kz + )                     (2.3)
+
+ = 2/   
+
+ 
+
+
+
+
+
+
+  A(z) =    kz Iint (k)  (2.4)
+
+       () 
+
+
+      SS-OCT 
+
+
+
+
+
+
+
+
+ SS-OCT -
+Mach-Zehnder InterferometerMZI
+
+
+       SS-OCT  MZI
+k-clock 
+ A-scan B-scan 
+
+      SS-OCT  96 
+1310 nm 
+ Matrigel 
+
+
+2.2.3 OCT 
+
+      OCT 
+
+
+
+
+
+
+
+
+
+
+ OCT 
+      
+
+
+
+
+
+       OCT 
+       Matrigel 
+
+
+       OCT 
+
+
+
+
+
+
+       B-scan 
+
+      OCT 
+
+ MedNeXt-B  ICEGBAG 
+
+
+2.3 
+
+2.3.1 OAC 
+
+Optical Attenuation CoefficientOAC
+
+
+
+
+
+
+
+
+
+ OCT 
+
+
+
+        t (r, ) = a (r, ) + s (r, )    (2.5)
+
+          
+ 
+
+
+
+OAC 
+
+OAC 
+
+
+
+
+
+Vermeer  OCT 
+
+
+
+[28]
+
+ z  OCT  I(z)
+
+
+
+           I0(z) exp -2  z           
+        = I (z)          0    (u)du    (2.6)
+
+      0  ()   
+ 2 
+
+
+
+      2-6 OCT 
+
+
+ I(z)
+      
+
+2.3.2 
+
+      2-6
+
+     I0           z           
+   I (u)du2       0           
+
+  z
+  =      exp -2        (v)dv    (2.7)
+
+2-6
+
+  (z) =   I (z)                 (2.8)
+
+         
+         2z I (u)du
+
+2-8
+
+
+
+
+
+ OCT 
+
+ N  I[i] i 
+
+
+
+  [i] =  I[i]                   (2.9)
+
+         N
+
+         2  I[ j]
+         j =i +1
+
+i N  
+
+
+
+       5.5 m
+ OAC 
+
+       A-scan  OAC
+ A-scan  OAC  CBS-
+Net 
+OAC 
+
+      OAC OAC 
+
+
+
+
+2.3.3 
+
+       OCT 
+
+
+      OCT 
+Sensitivity Roll-off
+
+
+Confocal Effect
+      
+
+ OAC 
+       B-scan 
+
+ OCT 
+[29]
+
+       z  A(z)
+       Imeas (z) = A(z)Itrue (z)  (2.10)
+
+true() () 
+
+
+
+
+
+       Icorr (z)  =   Imeas (z)   (2.11)
+                       A( z )
+
+2-11
+
+  s[i] =          I[i] / A[i]     (2.12)
+
+                  N
+
+          2  I[ j] / A[ j]
+                  j =i +1
+
+(A[i]) i (\mu_s[i])
+
+
+
+
+
+       A( z )  =  (z  - a)2  +1   (2.13)
+                      b2
+
+a  b  B-scan 
+
+
+
+
+
+ OAC 
+
+
+
+2-13
+
+ ab 
+
+ CH2-06 OAC 
+
+ B-scan a  b 
+
+ B-scan 
+
+2.3.4 OAC 
+
+
+
+
+
+OAC 
+
+
+
+ OCT 
+
+
+
+ OAC 
+
+[29]
+
+OAC 
+
+
+
+OAC 
+
+ OAC
+
+ ATP 
+ OAC 
+
+2.4 
+
+2.4.1 
+
+      
+
+
+
+      
+
+
+
+                                       X   DHW            (2.14)
+ DH  W                                                    (2.15)
+
+
+                                     Y {0,1}DHW
+
+ 1 0 
+
+ f_\theta X 
+
+ P
+
+                    P = f ( X )                           (2.16)
+
+P 
+
+
+
+
+
+               Y^i  =  1,   Pi  T                         (2.17)
+                        0,  Pi  T
+
+    ^ 
+
+
+
+
+
+
+
+2.4.2 
+
+      Convolutional Neural NetworkCNN
+
+
+
+
+
+
+
+
+
+
+ X W
+
+    Y (i, j, k) =  W (u,v, w)X (i - u, j - v, k - w) + b  (2.18)
+
+        u,v,w
+
+ijk uvw b
+
+
+
+
+ B-scan
+
+
+
+
+
+
+
+
+2.4.3 --
+
+--
+
+
+
+
+
+
+
+
+
+
+
+
+
+                               Skip
+
+Connection
+
+          (+ 1)
+
+
+     ( ) Fld =         U   (Fl  d       Fl  e  
+           Concat               +1  ),                 (2.19)
+
+U Concat 
+
+
+
+
+
+
+
+      U-Net     --                    [30] 
+MedNeXt 
+
+
+2.4.4 
+
+
+
+
+
+Dice 
+
+1
+
+Binary Cross-EntropyBCE
+
+
+
+     -1       yi                                 pi )
+       ||
+   LBCE=   i      log  pi  + (1-    yi ) log(1-        (2.20)
+
+         || 
+
+
+      BCE 
+
+
+
+2Dice 
+
+Dice 
+
+ Y  P Dice 
+
+         2 pi yi + 
+        Dice = i
+                                                       (2.21)
+               pi +  yi + 
+        i  i
+
+ Dice 
+
+        LDice = 1- Dice                                (2.22)
+
+
+
+Dice 
+
+
+
+3
+
+
+
+
+
+ clDice [24]
+
+Skeleton Recall Loss 
+
+[25]
+
+
+
+
+
+
+
+
+
+
+
+ 2.9 
+
+2.4.5 
+
+
+
+
+
+1Dice 
+
+Dice                                                   (2.23)
+                                    Dice = 2 | P  G |
+                                             |P|+|G|
+
+ P  G 
+
+2
+
+Intersection over UnionIoU
+
+
+
+        IoU = | P  G |                                 (2.24)
+               | PG |
+
+Dice  IoU 
+
+
+3
+
+Precision
+
+                Precision = TP           (2.25)
+                              TP + FP
+
+Recall
+
+                Recall = TP              (2.26)
+                          TP + FN
+
+TP FP FN 
+
+495%
+
+95%95th-percentile Hausdorff DistanceHD95
+
+
+
+  
+
+    d (SP , SG ) = mingSGp - g2 : p  SP  (2.27)
+
+HD95  95%
+
+ Hausdorff 
+
+5
+
+Average Surface DistanceASD
+
+
+
+
+
+       DiceIoUPrecisionRecallHD95  ASD
+
+
+
+
+2.5 MedNeXt-B 
+
+2.5.1 MedNeXt 
+
+      MedNeXt 
+ ConvNeXt 
+[18,19]
+
+       3×3×3
+
+
+
+
+
+
+
+
+
+
+      MedNeXt 
+
+
+2.5.2 
+
+       in
+ out  ×  ×  
+  Nstd = k 3CinCout                 (2.28)
+
+
+
+
+
+  Ndw = k 3Cin                      (2.29)
+
+ 1×1×1 
+
+  Npw = CinCout                     (2.30)
+
+
+
+  Ndsc = k 3Cin + CinCout           (2.31)
+
+
+
+
+
+      MedNeXt 
+
+
+
+
+
+
+
+
+2.5.3 MedNeXt-B --
+
+ MedNeXt-B  CBS-Net 
+--
+
+
+
+
+
+
+
+
+
+
+
+ ICE 
+
+
+
+
+
+
+ GBAG 
+
+MedNeXt-B  C=32 5×5×5 
+
+
+
+  Rexp = [2,3, 4, 4, 4, 4, 4,3, 2]  (2.32)
+
+
+
+
+
+      MedNeXt-B  CBS-Net 
+ B-scan 
+
+
+       CH2-07 CBS-Net  MedNeXt-B  stage 
+
+ 16³ C=256 
+forward 
+
+2.6 CBS-Net 
+
+2.6.1 
+      SS-OCT 
+
+
+
+
+
+
+       CBS-NetCoherent-enhancement Boundary-aware
+Skeleton-constrained Network MedNeXt-B 
+
+
+      
+      1ICE
+
+      2GBAG Sobel 
+
+
+      3
+
+      
+ CBS-Net 
+2.6.2 
+      CBS-Net -- OCT 
+
+       MedNeXt-B 
+
+
+       ICE 
+
+      
+ GBAG 
+
+      
+
+
+
+      CBS-Net 
+
+
+2.6.3 
+      
+
+                                      
+
+ICE              
+
+        
+
+GBAG                                  
+        
+
+                 
+
+                                      
+
+      ICE 
+GBAG 
+
+
+      
+
+
+2.7 ICE
+
+2.7.1 
+      OCT 
+
+
+
+
+      
+
+ OCT 
+
+
+       ICE  MedNeXt-B 
+
+
+
+      ICE  OCT 
+
+
+
+2.7.2 
+
+ MedNeXt-B 
+
+          F   BCDHW                     (2.33)
+
+    
+
+ICE  1 × 1 × 1 
+
+
+
+          A = Softplus(WA * F + bA )    (2.34)
+         =  sin(W * F + b )                               (2.35)
+
+            
+Softplus 
+
+
+
+    
+
+        Z = Ae j                                          (2.36)
+
+
+
+        Z = Fr + jFi                                      (2.37)
+
+
+
+        Fr = Acos                                         (2.38)
+        Fi = Asin                                         (2.39)
+
+   
+
+
+
+
+ CH2-08 sin 
+
+
+
+Softplus
+
+2.7.3 
+
+      ICE  1×k×k 
+B-scan  k=5
+ 1×5×5
+
+       1 B-scan 
+
+
+ MedNeXt-B                                                (2.40)
+      
+                                            K = Kr + jKi
+         
+      
+
+        Z = K *Z                                          (2.41)
+
+
+
+        Fr = Kr * Fr - Ki * Fi                            (2.42)
+        Fi = Kr * Fi + Ki * Fr                            (2.43)
+
+   
+
+
+
+
+
+
+
+
+
+2.7.4 
+
+
+
+        M = (Fr )2 + (Fi )2 +   (2.44)
+
+ = 10-6 
+
+ M -Squeeze-and-Excitation
+
+SE[21]
+
+
+
+        a =  g (GAP(M ))        (2.45)
+
+      GAP    
+  Sigmoid  
+
+ 1 × 1 × 1 
+
+
+
+        FICE = F +Wo * (a  M )  (2.46)
+
+  ICE  ICE 
+
+
+
+
+
+
+
+      ICE 
+
+
+       CH2-09 ICE  SE 
+  
+
+
+
+2.8 GBAG
+
+2.8.1 
+
+       SS-OCT  Matrigel 
+
+
+
+
+--
+
+
+
+
+
+
+
+
+Gradient-based Boundary-Aware Gate
+GBAG Sobel 
+
+
+
+
+
+2.8.2  Sobel 
+
+ FGBAG 
+
+ Sobel 
+
+               Gx = Kx * F                  (2.47)
+
+               Gy = Ky * F                  (2.48)
+
+               Gz = Kz * F                  (2.49)
+
+  Sobel 
+
+ Sobel 
+
+
+
+               d = [-1, 0,1]                (2.50)
+
+
+
+               s = [1, 2,1]                 (2.51)
+
+       Sobel 
+
+
+       L1 
+
+
+               G =| Gx | + | Gy | + | Gz |  (2.52)
+
+ L2 L1 
+
+
+
+       Sobel 
+
+
+2.8.3 
+
+       OCT 
+
+
+
+
+GBAG 
+
+               G = min (G, G + 3G )         (2.53)
+
+   
+
+
+
+
+
+
+
+
+
+
+
+ c
+
+               Gc = c  G                    (2.54)
+
+
+
+                =  (Ws *Gc )                (2.55)
+
+  1 × 1 × 1  
+Sigmoid  
+      
+
+
+       CH2-10 GBAG  GAP 
+
+MLP 
+ GBAG 
+
+2.8.4 
+
+GBAG 
+
+        FGBAG = GNF  (1+  )  (2.56)
+
+ GN  
+
+
+
+
+
+ 0  1
+
+
+
+
+
+
+
+-4 Sigmoid 
+
+ 0 GBAG 
+
+
+
+ Sobel GBAG 
+
+
+
+
+
+      GBAG 
+
+
+2.9 
+
+2.9.1 
+
+      
+
+
+      
+
+
+ Dice  BCE 
+
+
+       clDice 
+[24]Skeleton
+Recall Loss 
+ CPU [25]
+
+      
+
+
+
+       Skeleton Recall Loss 
+
+
+
+
+2.9.2 
+
+ G 1 0
+
+
+        Gerode = Erode(G)     (2.57)
+
+
+
+        B = G - Gerode        (2.58)
+
+ B 
+
+
+
+
+
+        S = Dilate(2) (B)  G  (2.59)
+
+Dilate(2)  
+
+
+
+
+
+
+
+
+
+
+
+2.9.3 
+
+ P
+
+ S
+
+         pisi + 
+         R = i
+          shell  si +         (2.60)
+
+        i
+
+          
+  10-5
+
+
+
+
+
+        Lshell = 1 - Rshell   (2.61)
+
+
+
+
+
+       CPU 
+
+
+2-60
+
+
+
+GPU 
+       CH2-11
+
+
+
+
+
+
+
+2.9.4 
+
+       Dice 
+
+
+
+
+         Ltotal = LDice + LBCE +  Lshell  (2.62)
+
+      Dice BCE 
+shell  
+
+
+ 
+
+          {0.1, 0.2, 0.4, 0.6,1.0}        (2.63)
+
+       0.4
+       Dice 
+BCE 
+
+
+
+
+
+
+2.10 CBS-Net 
+
+2.10.1 
+
+       OCT 
+
+
+
+
+ X    Z-score 
+
+
+
+         X norm  =  X  -                  (2.64)
+                       +
+
+    
+
+
+
+
+
+
+
+         X smooth = G g * X norm          (2.65)
+
+  
+
+
+
+
+
+
+
+
+
+
+2.10.2 
+
+       OCT 
+
+
+ 128×128×128 
+
+               X   patch  128128128     (2.66)
+
+ 3:7 /
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       CH2-12 3:7 
+/
+
+
+2.10.3 
+
+       PyTorch  nnU-Net v2  CBS-
+Net 
+
+       AdamW  1 × 10-3
+ 3 × 10-5   1 × 10-4
+2 1000  epoch
+
+      
+
+FP16 
+
+         
+
+                          
+
+                          PyTorch 2.1
+
+                          nnU-Net v2
+
+         GPU   NVIDIA GeForce RTX 4090
+
+         GPU              24 GB
+
+                          AdamW
+
+                          1×10³
+                 3×10
+
+                 1×10
+
+  Batch size     2
+
+                 1000
+
+                 128³
+
+                  FP16
+
+                 0.4
+
+
+
+ Sobel 
+ ICE  GBAG  MedNeXt-B 
+
+
+       52 13 39 
+5  0 
+
+
+       CH2-13
+"5
+ 0 " 52/13/39 
+
+2.10.4 
+
+       OCT 
+
+
+       800×800×1024 
+
+
+
+
+
+
+
+
+       CBS-Net
+
+
+   ()
+
+()
+
+               wm (i)Pm (i)
+         P(i) = m
+                             (2.67)
+                wm (i) + 
+              m
+
+() () 
+ 75%
+
+
+
+
+ ROI 
+
+
+
+
+
+
+
+
+       CH2-1475%
+
+
+2.11 PCA 
+
+       PSD  K-means++
+
+
+
+
+2.11.1 K-means++
+
+      K-means 
+
+
+
+
+ n  d 
+
+  X = {x1, x2 ,, xn}, xi   d      (2.68)
+
+ K  K-means 
+
+                  K
+
+    J =              xi - k22     (2.69)
+
+  k =1 xiCk
+
+      2 
+
+
+
+       K-means 
+K-means++
+
+
+
+
+1
+
+2 D(x)
+
+3
+
+
+
+   P(xi ) =             D(xi )2   (2.70)
+                         D(xj )2
+
+                     j
+
+4 K 
+
+5 K-means 
+
+
+
+
+
+ OAC 
+ K-means++
+      
+
+
+
+2.11.2 
+
+      Principal Component AnalysisPCA
+
+
+
+
+
+
+                X   nd      (2.71)
+
+ n d 
+
+
+
+         C = 1 XTX          (2.72)
+              n -1
+
+
+
+         Cvk = kvk          (2.73)
+
+    
+ k 
+
+
+
+         rk =   k           (2.74)
+
+                d
+
+                 j
+                j =1
+
+ K 
+
+                     K      (2.75)
+
+          RK = rk
+                    k =1
+
+ K 
+
+
+
+ x k 
+
+                tk = xT vk  (2.76)
+
+
+
+
+
+      PCA OAC 
+
+
+      PCA 
+
+
+
+
+
+
+2.11.3  Delta 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Delta Radiomics 
+
+[15,16]
+       ( 0)  ( 1)
+
+
+
+      xi  =  x(1)  -  x(0)  (2.77)
+               i        i
+
+( 0) ( 1) 
+
+
+
+      X = x1 x2  xd         (2.78)
+
+
+
+
+
+
+
+
+
+
+
+2.11.4 
+
+
+
+
+
+
+
+ PCA 
+      
+
+ PCA
+
+PCA 
+
+ X X
+
+      X = X1 - X 0          (2.79)
+
+ PCA 
+
+
+
+
+
+
+
+
+
+PCA 
+ATP 
+
+
+       PSD 
+
+
+
+2.12 
+
+       OCT 
+SS-OCT OAC  CBS-Net 
+
+
+      
+ OCT  A-scanB-scan  SS-OCT
+
+ OAC 
+
+
+       MedNeXt-B 
+ CBS-Net  OCT 
+ ICE GBAG 
+
+
+
+       K-means++PCA 
+ PSD 
+
+       OCT 
+ CBS-Net  PSD 
+
+ 3  CBS-Net 
+
+3.1 
+
+3.1.1 
+      
+
+Swept-Source Optical Coherence TomographySS-OCT
+intrahepatic cholangiocarcinomaiCCA
+
+       96  SS-OCT 
+
+
+
+       SS-OCT  1310 nm A-scan
+ 50 kHz-Mach-Zehnder Interferometer
+MZIk-clock
+
+
+
+       800×800×1024 
+ 4.0 mm×4.0 mm×5.6 mm 5.0
+m×5.0 m×5.5 m 5.0 m
+ 5.5 m
+
+      
+
+
+      SS-OCT 
+
+OCT 
+
+
+       B-scan
+
+
+
+3.1.2 
+       CBS-Net  iCCA  104 
+
+ OCT 
+      
+
+
+
+                                  3.1  OCT 
+
+  
+
+  52 50.00%
+        13 12.50%
+
+   39 37.50%
+
+        104 100.00%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      [1]
+ 104 
+
+
+
+
+ CH3-01
+
+
+1. 104 
+2. 52 13  39 
+3. 
+4.  0  52/13 
+5. 39 
+6. [1]
+ 
+
+3.1.3 
+
+       OCT
+
+
+
+
+ Ground Truth
+       ITK-SNAP  3 
+
+
+
+B-scan 
+
+
+
+
+      1  OCT 
+
+      2  Matrigel 
+
+
+
+      3 B-scan  
+
+
+
+      
+      
+
+      
+
+      
+
+       Ground
+Truth
+      
+
+       CH3-02
+      
+    · 3 
+    · 
+    · 
+    ·  DiceIoU 
+    · 
+    · 
+      
+ ICCKappa 
+
+3.2 
+
+3.2.1 
+      CBS-Net  PyTorch  nnU-Net v2 
+
+
+       NVIDIA GeForce RTX 4090 GPU 
+
+ 24 GB 
+ MedNeXt-B  ICE 
+
+       3.2 
+
+                                       3.2 
+
+  
+        GPU  NVIDIA GeForce RTX 4090
+
+                        24 GB
+
+                        PyTorch 2.1
+
+                        nnU-Net v2
+
+                        MedNeXt-B
+
+                        AdamW
+
+                         FP16
+
+                     Gradient Checkpointing
+
+
+
+3.2.2 
+
+       OCT 
+
+
+
+
+  Z-score 
+
+
+
+             X norm  =  X - X                (3.1)
+                        X +
+
+        OCT    
+
+
+
+
+
+
+             X smooth = G * X norm           (3.2)
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+1. 
+2. 
+3. 
+4.  Gamma 
+5. 
+ 
+
+
+      
+
+
+
+       CH3-03
+      
+    · Z-score 
+    · 
+    · 
+    · 
+    · 
+    · Gamma 
+    · 
+      
+
+3.2.3 
+       OCT  800×800×1024 
+
+
+
+
+       128×128×128 
+      X patch   128128128  3:7 
+
+
+       3:7 
+
+
+       MedNeXt-B  ICEGBAG 
+
+
+       AdamW 3.3 
+
+                                            3.3 CBS-Net 
+
+            
+
+            1283
+
+Batch size  2
+
+            1000
+
+            AdamW
+            1 × 10-3
+
+            
+           3 × 10-5
+
+           1 × 10-4
+
+   0.4
+
+  FP16  
+
+
+
+       FP16  ICE  GBAG 
+
+
+
+
+
+
+
+
+ CH3-04
+
+
+· 
+·  epoch 
+·  Dice 
+· 
+·  epoch 
+· 
+· 
+·  epoch 
+
+3.2.4 
+
+       128³
+ OCT 
+
+
+       800×800×1024 
+
+
+
+
+ 75%
+
+
+     ()
+
+()
+
+        wm (i)Pm (i)  (3.3)
+
+  P(i) = m
+
+         wm (i) + 
+                   m
+
+
+
+
+
+
+ ROI 
+      75%
+
+
+
+ CH3-05
+
+
+    · 
+    · 
+    · 75%
+    · 
+    · 
+    · 
+    · 
+
+3.3 
+
+
+
+ Dice 95%
+
+
+3.3.1 Dice 
+
+      Dice 
+
+
+   Dice 
+
+             Dice = 2 | P  G |  (3.4)
+             |P|+|G|
+
+         
+      Dice  0  1 1
+
+
+3.3.2 
+
+Intersection over UnionIoU
+
+
+
+             IoU = | P  G |     (3.5)
+             | PG |
+
+IoU  Dice 
+
+Dice  IoU 
+
+             Dice = 2 IoU       (3.6)
+             1+ IoU
+
+Dice  IoU 
+
+3.3.3 
+
+Precision
+
+             Precision = TP     (3.7)
+             TP + FP
+Recall
+
+           Recall = TP                                     (3.8)
+                   TP + FN
+
+
+
+· TP 
+· FP 
+· FN 
+ 
+
+
+
+       OCT 
+
+
+
+
+3.3.4 95%
+
+      95%95th-percentile Hausdorff DistanceHD95
+
+
+                                                           (3.9)
+                             d ( p, SG ) = min gSGp - g2
+
+
+
+                              DPG = {d ( p, SG ) : p  SP}  (3.10)
+
+
+           DGP = {d (g, SP ) : g  SG}                      (3.11)
+
+ 95%
+
+          HD95 = max Q95 (DPG ), Q95 (DGP )                (3.12)
+
+95()  95%
+HD95 
+
+
+
+3.3.5 
+
+      Average Surface DistanceASD
+
+
+
+
+            d( p, SG ) +  d(g, SP )
+        ASD = pSP  gSG
+                                                           (3.13)
+                   | SP | + | SG |
+
+||  || 
+
+ASD 
+
+ Dice  IoU HD95  ASD 
+
+
+
+
+
+
+
+
+3.3.6 
+
+DiceIoUPrecision  Recall  39 
+
+
+
+          
+
+
+        M  =   1 N   Mi               (3.14)
+              N
+                  i =1
+
+  = 39
+
+ HD95  ASD
+
+ 39 
+
+
+
+
+
+
+       CH3-06
+      
+
+    1. DiceIoUPrecision  Recall  39 
+    2. HD95ASD  39 
+    3.  HD95ASD 
+    4. 
+    5. 
+    6. 
+
+3.4 
+
+3.4.1 
+
+       CBS-Net  SS-OCT  11
+ SAM 
+ CNN nnU-Net MedNeXt 
+ Transformer 
+
+      
+
+    1.  ParaSAM2UNetnnSAM
+    2.  CNN  2D nnU-Net-ResEnc L
+    3.  CNN  U-NetSTU-NetnnU-Net-PlainnnU-Net-ResEnc L
+
+         MedNeXt
+    4.  Transformer  UNETRnnFormerSwinUNETR
+      
+ OCT 
+       B-scan 
+
+       CNN 
+
+
+      Transformer 
+
+
+
+
+       CBS-Net 
+
+
+3.4.2 
+
+      11  CBS-Net 
+
+
+
+
+1
+2 OCT 
+3
+4 75%
+5 DiceIoUPrecisionRecallHD95  ASD 
+6
+
+
+
+
+
+
+ GMACs 
+
+
+3.4.3 
+
+ SS-OCT  3.4 
+
+               3.4  SS-OCT 
+
+               GMAC Dice/ IoU/    ASD
+
+                /M  s  %  % /% /% HD95 
+
+ParaSAM2      2D SAM2 240.0 [R1] 78.80 68.76 81.1 83.4 13.00 3.50
+
+UNet[10]      0           8  0
+
+nnSAM[11] 2D SAM 133.8 [R1] 83.23 72.92 83.1 88.4 11.75 3.15
+
+              2           4  6
+
+2D nnU-Net- 2D CNN 71.81 [R1] 87.54 79.49 92.5 85.0 2.00 1.00
+
+ResEnc L[26]              9  0
+
+U-Net[30]     3D CNN 37.53 [R1] 74.28 60.50 83.6 69.0 7.50 2.90
+
+                          0  2
+
+STU-Net[31] 3D CNN 58.26 [R1] 73.77 60.03 83.7 68.2 7.68 2.99
+
+                          9  6
+
+nnU-Net-      3D CNN 44.81 [R1] 88.59 81.16 93.6 89.0 2.00 1.16
+
+Plain[26]                 5  5
+                     GMAC Dice/ IoU/          ASD
+
+                /M     s  %  % /% /% HD95 
+
+nnU-Net-      3D CNN 102.4 [R1] 88.91 81.01 92.3 90.7 1.73 1.07
+
+ResEnc L[26]        0        0  1
+
+MedNeXt[18] 3D CNN 10.96 211.0 87.90 80.02 90.2 87.8 1.00 0.92
+
+                             9  3
+
+UNETR[12] 3D Transfo 92.78 [R1] 78.56 64.87 79.5 78.2 4.50 2.25
+
+              rmer           7  7
+
+nnFormer[13] 3D Transfo 150.0 [R1] 76.65 62.77 84.7 71.1 5.10 2.46
+
+              rmer  0        9  0
+
+SwinUNETR[ 3D Transfo 62.19 [R1] 80.59 68.31 76.3 87.4 67.35 6.48
+
+14]           rmer           3  2       [R3]
+
+CBS-Net       3D CNN 13.37 212.4 89.10 81.55 91.1 89.5 1.00 0.82
+
+                             3  0
+
+
+
+1. DiceIoUPrecision  Recall  39 
+
+
+
+2. HD95  ASD  39 
+
+
+
+3. GMACs  128³
+
+4. "--" GMACs 
+
+5. *870.0 GMACs  nnU-Net-ResEnc L 
+
+[R1]
+
+ 3.4  SS-OCT 
+
+
+
+ CNN 
+
+ParaSAM2UNet  nnSAM  Dice  78.80% 83.23%IoU  68.76%
+
+ 72.92% nnSAM  ParaSAM2UNet 
+
+HD95  13.00  11.75  CBS-Net  1.00 
+
+ OCT  B-scan 
+
+
+
+
+
+
+
+ CNN nnU-Net-
+
+Plain  nnU-Net-ResEnc L  88.59% 88.91% Dice
+
+
+
+MedNeXt  10.96 MDice  87.90%
+
+
+
+ MedNeXt CBS-Net  Dice  89.10%IoU  81.55%
+
+ MedNeXt-B  OCT 
+
+       Transformer UNETR
+
+nnFormer  SwinUNETR  Dice  78.56%76.65% 80.59%
+SwinUNETR  Dice  Transformer  HD95  67.35 
+ASD  6.48 
+
+      
+
+ Dice  IoU 
+
+
+      CBS-Net  89.10% Dice  81.55% IoU
+ 3.4  HD95  1.00  MedNeXt 
+ASD  0.82 
+
+      CBS-Net  Precision  91.13% nnU-Net-Plain  93.65%
+ nnU-Net-ResEnc L  92.30%Recall  89.50% nnU-Net-ResEnc L 
+90.71%CBS-Net  DiceIoU  ASD 
+
+
+      CBS-Net 
+
+
+
+      
+
+
+       - 1110Gemini  - .docx
+3.4.4 
+
+       CBS-Net 
+
+
+      
+
+
+
+
+      MedNeXt  10.96 M 
+ CBS-Net  13.37 M  Dice  87.90%CBS-Net 
+ ICE 
+ OCT 
+
+      CBS-Net 
+HD95  1.00 ASD  0.82  nnU-Net-ResEnc L  1.73  1.07
+ CBS-Net  GBAG 
+
+
+      
+
+
+
+3.5 
+
+       CBS-Net  MedNeXt-B 
+GBAG  ICE
+
+
+      
+
+
+3.5.1 
+      
+    ·  0 MedNeXt-B 
+    ·  1MedNeXt-B 
+    ·  2MedNeXt-B  GBAG
+    ·  3MedNeXt-B  ICE
+    ·  4MedNeXt-B  GBAG  ICE
+    ·  5 CBS-Net ICEGBAG 
+      
+
+
+
+3.5.2 
+
+              3.5 CBS-Net 
+
+                              
+             Dice/% IoU/% /% /% HD95 ASD /M GMACs
+
+0 MedNeXt-B 87.90 80.02 90.29 87.83 1.00 0.92 10.96 211.0
+1 +  88.00 80.34 89.79 89.98 0.98 0.83 10.96 211.0
+
+2  + GBAG 88.50 81.28 90.01 89.44 1.00 0.87 10.96 211.3
+
+3  + ICE     88.64 81.44 90.20 89.74 0.95 0.85 13.37 212.1
+
+4  + GBAG +  88.90 81.46 90.60 89.30 1.00 0.90 13.37 212.4
+
+   ICE
+
+5  CBS-Net 89.10 81.55 91.13 89.50 1.00 0.82 13.37 212.4
+
+    3.5 
+   1
+    MedNeXt-B Dice  87.90%
+
+ 88.00% 0.10 IoU  80.02% 80.34%
+
+   Recall  87.83%
+
+89.98% 2.15 ASD  0.92  0.83 
+
+   
+
+
+
+   
+
+
+
+       Precision  90.29% 89.79%
+
+
+
+
+      2GBAG 
+       MedNeXt-B  GBAG Dice  88.50%
+ 0.60 IoU  81.28% 1.26 
+      Precision  90.29% 90.01%Recall  87.83% 89.44%
+      GBAG 
+ Sobel 
+
+      GBAG  0.3 GMACs
+ 10.96 M
+
+      3ICE 
+       MedNeXt-B  ICE Dice  88.64%
+0.74 IoU  81.44%
+      HD95  1.00  0.95 
+      ICE 
+HD95  ICE 
+
+       GBAG ICE 
+
+       ICE  10.96 M  13.37 MGMACs
+ 211.0  212.1
+      4ICE  GBAG 
+       ICE  GBAG  Dice  88.90% MedNeXt-
+B  1.00 IoU  81.46%
+       ICE  GBAG  Dice
+
+      ICE 
+ GBAG 
+
+      
+
+      
+
+      5 CBS-Net 
+       GBAG  ICE 
+ CBS-Net  Dice  89.10%IoU  81.55%
+
+       MedNeXt-B  Dice  1.20 IoU  1.53
+ASD  0.92  0.82 
+
+       13.37 M 2.41 M 1.4
+GMACs
+
+      
+ Dice
+IoU  ASD
+
+       HD95  1.00 
+
+
+
+       CBS-Net 
+
+
+3.5.3 
+       CBS-Net 
+       ASD 
+
+
+
+
+      ICE  GBAG ICE 
+GBAG 
+
+
+      
+ OCT 
+
+
+       CH3-07
+      
+    1. 
+    2. 
+    3. 39  Dice  ASD
+    4. 
+    5. 
+    6. 
+       39  0.100.60
+0.74  1.20  Dice 
+
+3.6 
+
+      
+ B-scanEn-face 
+
+      3.6.1 
+
+                          3.1 
+
+      Frontiers | Automated detection and growth tracking of 3D bio-printed organoid
+clusters using optical coherence tomography with deep convolutional neural networks
+
+      frontiersin.org
+       3 B-scanEn-face 
+
+       3.1 
+
+       B-scan 
+
+       En-face 
+
+      
+
+      CBS-Net 
+
+
+       3.1 ICE 
+
+      
+
+
+3.6.2 
+      
+
+
+
+
+       B-scan 
+
+
+
+      
+
+
+      
+
+
+
+      CBS-Net  ICEGBAG 
+
+
+      CBS-Net 
+
+
+
+3.6.3 
+      
+
+
+      
+    · 
+    · 
+    · 
+    · 
+    · 
+      
+
+
+
+3.7 
+
+3.7.1 
+       CBS-Net  OCT 
+
+
+      
+
+
+      
+      1 
+
+
+      2 
+
+
+      3 
+
+
+      4 
+
+
+      
+
+CBS-Net 
+
+
+3.7.2 
+      CBS-Net 
+      ICE 
+
+
+      GBAG  Sobel 
+
+
+      
+
+
+      
+
+
+
+      CBS-Net 
+
+
+3.7.3 
+       CBS-Net 
+
+
+      
+    1. Dice  5 
+    2. HD95  5 
+    3. 
+    4. 
+    5. 
+    6. 
+       CH3-08
+       AI  39  DiceIoUHD95  ASD
+
+
+    ·  OCT 
+    · Ground Truth
+    · CBS-Net 
+    · 
+    · 
+      
+
+CBS-Net 
+
+3.8 
+
+3.8.1 
+       39 
+
+
+      
+
+
+       3.4  3.5 
+
+
+       39 
+
+
+
+3.8.2 
+
+       Dice  HD95 
+
+
+        i = M A,i - M B,i  (3.15)
+
+\(M_{A,i}\)\(M_{B,i}\) A  B  i 
+
+
+
+       Wilcoxon 
+
+
+       Bootstrap  95%
+
+
+
+
+ Holm 
+       39  P 
+
+
+
+ CH3-09
+
+
+· 39  DiceIoUPrecision  Recall
+· 39  HD95  ASD
+· CBS-Net  MedNeXtnnU-Net-PlainnnU-Net-ResEnc L 
+
+    
+
+· Wilcoxon 
+· 95% Bootstrap 
+· 
+ 
+
+
+
+3.8.3 
+
+       39 
+
+
+ CBS-Net 
+
+
+
+
+       OCT 
+
+
+       104 
+
+
+
+
+       39 
+
+3.9 
+
+3.9.1 
+
+      Parameters
+
+
+      
+
+
+       MedNeXt-B  ICE  GBAG CBS-Net  10.96
+M  13.37 M
+
+      
+
+            P = 13.37 -10.96 = 2.41 M
+
+
+
+        RP  =  13.37 -10.96  100%    22.0%
+                   10.96
+
+ CBS-Net  MedNeXt-B  22.0%
+
+GBAG  Sobel 
+
+ICE 
+
+
+
+3.9.2 
+
+       GMACs  128³
+      MedNeXt-B  211.0 GMACs CBS-Net 
+ 212.4 GMACs
+      
+
+                               C = 212.4 - 211.0 = 1.4 GMACs
+      
+
+                                     212.4 - 211.0
+                              RC = 211.0 100%  0.66%
+       CBS-Net  MedNeXt-B  0.7%
+      
+      ICE 
+
+      GBAG  Sobel 
+
+      
+
+ CPU 
+      
+
+
+
+3.9.3  nnU-Net-ResEnc L 
+
+nnU-Net-ResEnc L  102.40 MCBS-Net
+ 13.37 M
+       102.40  7.66  nnU-Net-ResEnc L  CBS-
+                                  13.37
+
+Net  7.7 
+      nnU-Net-ResEnc L  870.0 GMACs
+
+CBS-Net  212.4 GMACs 870.0  4.10
+                                           212.4
+
+       CBS-Net  nnU-Net-ResEnc L  1/4.1
+      CBS-Net  3.4 
+ GMACs  MedNeXt 
+ MedNeXt 
+ nnU-Net-ResEnc L 
+3.9.4 
+      
+
+       CBS-Net  800×800×1024 
+ ROI 
+       RTX 4090
+GPU 
+       GMACs  GPU 
+
+      
+
+       CH3-10
+      
+    1.  128³
+    2.  800×800×1024 
+    3. 
+    4.  GPU 
+    5. GPU 
+    6. 32  36 
+
+3.10 
+
+       CBS-Net 
+
+
+       CBS-Net  104  iCCA  OCT 
+
+
+
+
+       DiceIoUPrecisionRecallHD95  ASD 
+ 39 CBS-Net  89.10% Dice  81.55%
+ IoU Dice  IoU HD95  1.00 
+ASD  0.82 
+
+       MedNeXt-B ICEGBAG 
+
+ CBS-Net  89.10% Dice
+ 0.82  ASD
+
+       CBS-Net 
+13.37 M 212.4 GMACs MedNeXt-B  2.41 M 
+1.4 GMACs  nnU-Net-ResEnc L
+
+
+       CBS-Net  SS-
+OCT 
+
+ OAC 
+   PSD 
+
+      4.1 
+      
+
+
+
+
+      Optical Coherence TomographyOCT
+
+
+Optical Attenuation CoefficientOAC
+
+       CBS-Net 
+Phenotype-Stratified DeltaPSD
+ OCT  CBS-Net 
+ OAC 
+
+
+ PSD Principal Component Analysis
+PCAAdenosine
+TriphosphateATP
+      PSD 
+
+
+
+       4-1 
+       4-1 PSD 
+      
+    1. Day 3  OCT 
+    2. Day 5  48 h OCT 
+    3. CBS-Net 
+    4.  OAC 
+    5. K-means++ 
+    6. Day 5  Day 3 
+    7. 42 
+    8. PCA  PSD 
+    9. RGS 
+    10. ATP 
+      CBS-Net 
+
+
+      4.2 
+      4.2.1 
+       PSD 
+
+ OCT 
+ ATP 
+       32  14 20 mol/L40
+mol/L  80 mol/L  6 
+
+       36 5-5-FU
+ 5-FUGem+5FUGem+Cis
+Gem+Ox 5-FU 5FU+Ox
+ 6 
+       4-1
+
+                                    4-1 
+
+           
+
+           14
+
+   20 mol/L 6
+
+  40 mol/L 6
+
+   80 mol/L 6
+
+           32
+
+  NC 6
+
+  5-FU     6
+
+  Gem+5FU  6
+
+  Gem+Cis  6
+
+  Gem+Ox   6
+
+  5FU+Ox   6
+
+           36
+
+
+
+
+4.2.2  OCT 
+
+
+
+Day 3 
+
+
+
+Day 5  48 h 
+
+ OCT  ATP 
+
+ATP 
+
+ Day 3  Day 5  OCT 
+
+ Day 5 ATP 
+
+
+
+Day 3  Day 5 
+
+
+
+ PSD 
+
+
+
+4.2.3 ATP 
+
+ATP 
+
+ATP  ATP 
+
+
+
+ Day 5 OCT  ATP 
+
+ i  ATP 
+       = 1,2, ... , , 
+
+ ATP 
+
+ ATP 
+
+        Vg   =   Ag        100%  (4.1)
+                Acontrol
+
+  ATP control  ATP 
+
+  ATP 
+
+ATP  OCT 
+
+OCT 
+
+ATP 
+
+4.3 
+
+4.3.1  CBS-Net 
+
+ Day 3  Day 5  OCT 
+
+ CBS-Net 
+
+
+
+ CBS-Net 
+
+ OAC 
+
+ OCT  OAC 
+ OAC 
+
+
+
+
+
+4.3.2  OAC 
+
+
+
+OAC 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ OAC Scatt_Mean
+
+Scatt_STD
+
+OAC OAC 
+
+
+
+ 1310 nm OAC 
+
+ OAC 
+
+
+
+ OAC 
+
+
+
+
+
+4.3.3  K-means++ 
+
+
+
+
+
+
+
+
+
+ Z-score 
+
+ K-means++ 
+
+ i  = [1, 2, ... , ]T
+d 
+
+K-means++ 
+
+           K                  2
+                              2
+             J =      xi - k     (4.2)
+
+           k =1 xiCk
+
+ k 
+
+
+ K=6
+
+ 4 
+
+1. Cystic
+
+2. Large Solid
+
+3. Small Solid
+
+4.  OAC High-OAC Dense Apoptotic
+
+
+
+ 4 
+
+
+
+
+
+" OAC "
+
+
+
+
+
+ Day 3 
+
+Day 5 
+
+
+
+4.3.4 
+
+
+
+/OAC 
+
+ i  k 
+
+ = ||
+
+ j  i  k 
+
+         =  1     
+
+               
+
+ m  j 
+
+
+
+
+
+ PCA 
+
+ 44 
+
+4  11 
+
+ 2  42 
+
+       i  = [1, 2, ... , 42]T
+ OAC 
+
+
+
+
+
+        4-2 
+
+                    
+
+        OAC         
+  6  4              4 
+
+                    44 
+
+  2  42 
+
+4.4 
+4.4.1 
+
+
+ Day 5 
+
+
+
+
+ Day 5 
+
+
+       PSD
+
+ PCA 
+
+       i  Day 3  Day 5 
+                                      (3) = [(13), ... , (432)]T
+                                      (5) = [(15), ... , (452)]T
+
+ i  PSD 
+                                          = (5) - (3)
+
+ j 
+                                         = (5 ) - (3 )
+
+
+
+
+
+ OAC 
+       PCAPSD
+
+
+
+
+
+
+
+
+
+
+
+4.4.2  PCA 
+
+ PSD 
+
+  X  =       X1T         (4.3)
+             XT2  
+                  
+                  
+        
+                  
+             XTn  
+
+n 
+
+
+ PCA  PCA
+
+ Z-score 
+
+ j 
+
+       =   -       
+              
+
+ j 
+
+
+
+         ×
+
+ = 42
+
+ PCA
+
+
+
+       =     1  1  T
+             -
+
+
+
+                                              = 
+ k 
+
+       i  k 
+                                             = T 
+
+ i 
+       Kaiser  1 
+
+ 5  1
+
+ 5 
+
+      4.4.3  PSD 
+
+      
+
+
+
+ k 
+
+          =        
+             =1
+
+K=5  k 
+
+ i  PSD 
+
+             
+
+  PSD, =   
+
+                                                                       =1
+
+
+
+
+
+
+
+       5 
+ 4-3
+
+   4-3  PCA 
+  /%   /% 
+
+PC1  4.715  28.55 0.3750  4.296  26.11 0.3296
+
+PC2  3.320  20.10 0.2641  4.003  24.33 0.3071
+
+PC3  1.857  11.24 0.1477  2.096  12.73 0.1608
+
+PC4  1.509  9.14 0.1200   1.430  8.69 0.1097
+
+PC5  1.172  7.09 0.0932   1.209  7.35 0.0928
+
+     --     76.12 1.0000  --     79.20 1.0000
+
+       4-3  5  76.12%
+ 79.20% 5 
+
+
+      
+ PCA 
+
+
+      4.4.4 
+       42 
+ 32  36  42 
+ PCA
+ ATP 
+       42 
+ ATP  Pearson  0.74
+seed=42 42 
+ 16  PCA 
+       20 000  ATP 
+ 16 
+      
+ 1 
+ 3  16  16 
+
+       PSD  ATP  Pearson 
+ 0.934  0.888
+      
+
+       ATP 
+ 32  36 
+
+
+
+
+
+  4.4.5 PSD 
+
+PCA 
+
+ OAC 
+
+
+
+ PCA  PSD 
+
+
+
+ i  
+
+                K
+
+   FPSD,i =        wk  z  T  v  k    (4.4)
+                          i
+
+             k =1
+
+
+
+                   K               
+                                   
+   FPSD,i=z  T         wk    vk      (4.5)
+             i
+                 k =1              
+
+
+
+                K                    (4.6)
+
+         = wk vk
+               k =1
+
+ PSD 
+
+ 
+
+
+      
+ 3  1  3 
+PSD 
+
+
+       OAC 
+
+ OAC 
+
+
+      PCA 
+ PSD 
+
+
+4.5  ATP 
+
+4.5.1 PSD  ATP 
+
+
+
+ Pearson  Spearman  PSD  ATP
+
+
+Pearson 
+
+                          n
+
+                    (Fi - F )( Ai - A)
+                   i =1
+            r=                            (4.7)
+                n               n
+
+                  (Fi - F )2 ( Ai - A)2
+                i =1            i =1
+
+       i  PSD  ATP 
+ n 
+
+Spearman 
+
+
+
+ Pearson  Spearman 
+
+ PSD  ATP 
+
+4.5.2  RGS
+
+
+
+Relative Growth ScoreRGS
+
+ i  PSD  
+
+control
+
+ RGS 
+
+                      RGSi   =    Fi      (4.8)
+                                Fcontrol
+
+ RGS  1RGS
+
+ RGS 
+
+
+
+RGS 
+
+RGS 
+
+
+
+      RGS  PSD 
+ ATP 
+ RGS 
+
+4.5.3 
+
+       Pearson  Spearman  PSD 
+ATP  = 0.05
+
+      ±mean±SDATP 
+ ATP 
+      Day 3  Day 5 
+
+
+       PSD  ATP 
+Pearson  ATP 
+ Pearson  P 
+
+
+
+4.6 
+
+4.6.1  PCA 
+       PSD 
+
+ PCA  5  1 Kaiser
+
+
+       5  4.7153.3201.8571.509 
+1.172 76.12% 5 
+4.2964.0032.0961.430  1.209 79.20%
+
+       PCA  5 
+ 5 
+
+      
+ 45  6 PSD  ATP  Pearson 
+ 0.9300.934  0.931 0.004
+
+
+
+       K=4K=5  K=6 
+
+
+4.6.2 PSD  ATP 
+      PSD  ATP  Pearson 
+
+ = 0.934 Spearman  = 0.908Pearson 
+ = 1.4 × 10-14PSD  ATP 
+ Pearson  = 0.888 Spearman  =
+0.876Pearson  = 3.8 × 10-10
+
+      PSD  ATP
+
+PSD 
+
+
+                    [1]           [1]  
+ParaSAM2CNN 
+Pearson  0.938  0.887 CBS-Net 
+ PSD  0.934  0.888
+
+      
+
+[1]
+
+
+
+      4.6.3 
+      
+
+      1 Day 5  PCA 
+ Day 3 
+      2 PCA 
+
+      3PSD Day 5  Day 3 
+PCA 
+       ATP  4-4
+
+                       4-4  ATP 
+
+        Pearson r      Pearson r
+           Spearman       Spearman 
+
+       -0.900-0.876   +0.861+0.899
+
+       +0.721+0.716   +0.642+0.636
+
+PSD    +0.934+0.908   +0.888+0.876
+
+       PCA 
+ PCA 
+ 0.29
+
+       4-4 
+       Pearson -0.900 
++0.861 PCA 
+
+
+       Pearson  0.721  0.642
+
+ PCA 
+      PSD  PCA 
+ Pearson  0.934  0.888 Spearman 
+ 0.908  0.876PSD 
+
+       PCA 
+ 0.29 PCA 
+
+
+       ATP 
+
+
+      4.6.4 
+       PSD  32 
+ ATP  4-5
+
+        4-5 
+
+    n  F   RGS  ATP/(×10 RLU)                 ATP /%
+                                                   100.0
+    14 +0.928±0.501 1.000±0.540 1.577±0.351
+
+20 M 6 -0.128±0.359 -0.138±0.387 0.675±0.097  42.8
+
+40 M 6 -0.886±0.302 -0.955±0.326 0.043±0.015  2.7
+
+80 M 6 -1.152±0.396 -1.241±0.427 0.032±0.018  2.1
+
+       4-5 PSD  RGS 
+ RGS  1.00020 mol/L -0.13840
+mol/L  80 mol/L -0.955 -1.241
+
+      ATP 20 mol/L  ATP 
+ 42.8%40 mol/L  2.7%80 mol/L 
+ 2.1%
+
+      PSD  ATP 
+
+
+       14  PSD 
+ 40 mol/L  80 mol/L  12  PSD 
+PSD 
+
+
+      20 mol/L  PSD
+
+
+
+
+       PSD  ATP 
+
+
+
+
+      4.6.5 
+       PSD 
+ 36 
+       PSD  ATP  Pearson 
+0.888Spearman  0.876
+       4-6
+
+        4-6 
+    n  F   RGS                     ATP/(×10 RLU) ATP /%
+
+NC  6 +1.513±0.377 1.000±0.249     5.466±0.635   100.0
+
+5-FU 6 +0.249±0.326 0.165±0.215    0.668±0.196   12.2
+
+Gem+5FU 6 -0.820±0.384 -0.542±0.254 0.008±0.006  0.1
+
+Gem+Cis 6 -0.951±0.207 -0.629±0.137 0.005±0.004  0.1
+
+Gem+Ox 6 -0.644±0.409 -0.426±0.270 0.005±0.002   0.1
+
+5FU+Ox 6 +0.653±0.394 0.432±0.261  1.174±0.316   21.5
+
+ 4-6 
+
+Gem+5FUGem+Cis  Gem+Ox 
+
+ ATP  0.1% RGS
+
+-0.542-0.629 -0.426
+
+5-FU  ATP  12.2% RGS  0.165
+
+5FU+Ox  ATP  21.5% RGS
+
+ 0.432
+
+ RGS  1.000
+
+PSD  ATP 
+
+ OAC 
+
+ PSD 
+
+
+
+ PSD  ATP 
+
+ OAC 
+
+
+
+4.7 
+
+ PSD  OCT 
+
+ ATP 
+
+
+
+ CBS-Net  OCT 
+
+ OAC  K-means++
+
+ OAC 
+
+ 4  44  2 
+
+ 42 
+
+ PCA 
+
+ Day 5  Day 3 
+
+ 16  PCA  PSD 
+
+ RGS
+
+ 32  36  ATP 
+
+ PSD  PSD 
+
+ ATP  Pearson  0.934 0.888
+
+PSD 
+ ATP 
+       CBS-Net  PSD 
+
+
+ ATP 
+ OCT 
+
